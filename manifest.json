@@ -1,0 +1,14 @@
+{
+  "pygbag": {
+    "title": "Dino Hunter",
+    "author": "Enzo", 
+    "modules": [
+      "main"   
+    ],
+    "main": "main.py",
+    "assets": [],
+    "description": "Dino Hunter - versão web do jogo Pygame.",
+    "version": "1.0",
+    "orientation": "landscape"
+  }
+}
